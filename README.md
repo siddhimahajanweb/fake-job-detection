@@ -89,7 +89,7 @@ Reported project results (verify against your final evaluation):
 ![nlp](fakejob.png)
 
 ### Confusion Matrix
-![Confusion Matrix](fakejob2.png)
+![Confusion Matrix](fakejob2png.png)
 ## 👩‍💻 Author
 
 **Siddhi Balaji Mahajan**
