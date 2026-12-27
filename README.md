@@ -85,8 +85,11 @@ Reported project results (verify against your final evaluation):
 
 ## 📸 Project Screenshots
 
-Project screenshots and model evaluation results will be displayed here.
+### nlp Preview
+![nlp](fakejob.png)
 
+### Confusion Matrix
+![Confusion Matrix](fakejob2.png)
 ## 👩‍💻 Author
 
 **Siddhi Balaji Mahajan**
